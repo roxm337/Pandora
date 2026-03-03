@@ -1,0 +1,6 @@
+requests
+cryptography
+psutil
+pywin32
+pyperclip
+pillow
